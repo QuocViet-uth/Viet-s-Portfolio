@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="viet.png" type="image/png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Việt's Portfolio</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Rajdhani:wght@300;400;500;600;700&family=Titillium+Web:wght@200;300;400;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <!-- AOS Animation Library -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+    <!-- GSAP for advanced animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+    <!-- Three.js for 3D effects -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Particles.js for background effects -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Scanline effect -->
+    <div class="scanlines"></div>
+
+    <!-- Custom Cursor Elements -->
+    <div class="custom-cursor"></div>
+    <div class="cursor-dot"></div>
+
+    <!-- Grid Background -->
+    <div class="grid-pattern"></div>
+
+    <!-- Holographic floating elements -->
+    <div class="holo-element" style="top: 15%; left: 10%;"></div>
+    <div class="holo-element" style="top: 60%; right: 5%;"></div>
+    <div class="holo-element" style="top: 30%; right: 20%;"></div>
+    <div class="holo-element" style="bottom: 10%; left: 25%;"></div>
+
+    <!-- Loader with Terminal -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-terminal">
+                <div class="loader-output">
+                    <div class="loader-output-line">$ Initializing system...</div>
+                    <div class="loader-output-line">$ Loading resources...</div>
+                    <div class="loader-output-line">$ Configuring neural network...</div>
+                    <div class="loader-output-line">$ Establishing secure connection...</div>
+                    <div class="loader-output-line">$ Authenticating user...</div>
+                    <div class="loader-output-line">$ Access granted. Welcome.</div>
+                </div>
+                <div class="loader-progress">
+                    <div class="loader-progress-bar"></div>
+                </div>
+            </div>
+            <div class="loader-text">ACCESSING MAINFRAME</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+            </a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home" data-text="Home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about" data-text="About">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills" data-text="Skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects" data-text="Projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact" data-text="Contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Digital Rain Background -->
+    <div class="digital-rain" id="digital-rain"></div>
+
+    <!-- 3D Particles Background -->
+    <div id="particles-js"></div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+                        <h1 class="glitch-effect" data-text="Hello, I'm Trương Lê Quốc Việt">
+                            Hello, I'm<br>
+                            <span class="text-glitch">Trương Lê Quốc Việt</span>
+                        </h1>
+                        <p id="typing-text"></p>
+                        <div class="hero-buttons d-flex gap-3">
+                            <a href="#contact" class="btn-cyber">Contact Me</a>
+                            <a href="#projects" class="btn-outline">My Projects</a>
+                        </div>
+                        <div class="footer-social hero-social-icons">
+                            <a href="https://github.com/QuocViet-uth" target="_blank"><i class="fab fa-github"></i></a>
+                            <a href="https://www.facebook.com/vince.truong.2005/" target="_blank"><i class="fab fa-facebook"></i></a>
+                             
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-img" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000" style="margin-top: 30px;">
+                        <div class="cyber-box">
+                            <div class="cyber-box-inner">
+                                <div class="cyber-box-corners">
+                                    <div class="cyber-corner corner-tl"></div>
+                                    <div class="cyber-corner corner-tr"></div>
+                                    <div class="cyber-corner corner-bl"></div>
+                                    <div class="cyber-corner corner-br"></div>
+                                </div>
+                                <img src="viet.png" alt="Profile Image" style="width: 100%; height: auto; border-radius: 2px;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2 class="glitch-effect" data-text="About Me">About Me</h2>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="cyber-box" data-aos="fade-up">
+                        <div class="cyber-box-inner about-content">
+                            <div class="cyber-box-corners">
+                                <div class="cyber-corner corner-tl"></div>
+                                <div class="cyber-corner corner-tr"></div>
+                                <div class="cyber-corner corner-bl"></div>
+                                <div class="cyber-corner corner-br"></div>
+                            </div>
+                            <div class="row about-row">
+                                <div class="col-12 col-md-6 mb-4">
+                                    <div class="about-block">
+                                        <div class="about-block-header">
+                                            <i class="fas fa-user-circle about-icon"></i>
+                                            <h3>Personal Info</h3>
+                                        </div>
+                                        <div class="about-block-content">
+                                            <div class="info-list">
+                                                <div class="info-item">
+                                                    <div class="info-item-label">
+                                                        <i class="fas fa-id-card"></i>
+                                                        <span>Name</span>
+                                                    </div>
+                                                    <div class="info-item-value">Trương Lê Quốc Việt</div>
+                                                </div>
+                                                <div class="info-item">
+                                                    <div class="info-item-label">
+                                                        <i class="fas fa-phone"></i>
+                                                        <span>Phone</span>
+                                                    </div>
+                                                    <div class="info-item-value">+84 971 390 849</div>
+                                                </div>
+                                                <div class="info-item">
+                                                    <div class="info-item-label">
+                                                        <i class="fab fa-telegram"></i>
+                                                        <span>Telegram</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-12 col-md-6 mb-4">
+                                    <div class="about-block">
+                                        <div class="about-block-header">
+                                            <i class="fas fa-briefcase about-icon"></i>
+                                            <h3>Professional Info</h3>
+                                        </div>
+                                        <div class="about-block-content">
+                                            <div class="info-list">
+                                                <div class="info-item">
+                                                    <div class="info-item-label">
+                                                        <i class="fab fa-github"></i>
+                                                        <span>GitHub</span>
+                                                    </div>
+                                                    <div class="info-item-value">QuocViet-uth</div>
+                                                </div>
+                                                <div class="info-item">
+                                                    <div class="info-item-label">
+                                                        <i class="fas fa-map-marker-alt"></i>
+                                                        <span>Location</span>
+                                                    </div>
+                                                    <div class="info-item-value">HCM, Vietnam</div>
+                                                </div>
+                                                <div class="info-item">
+                                                    <div class="info-item-label">
+                                                        <i class="fas fa-language"></i>
+                                                        <span>Languages</span>
+                                                    </div>
+                                                    <div class="info-item-value">Vietnamese, English</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+    <div class="container">
+        <div class="section-title" data-aos="fade-up">
+            <h2 class="glitch-effect" data-text="My Skills">My Skills</h2>
+        </div>
+
+        <div class="skills-container">
+            <div class="cyber-box" data-aos="fade-up" data-aos-delay="100">
+                <div class="cyber-box-inner skill-item">
+                    <div class="cyber-box-corners">
+                        <div class="cyber-corner corner-tl"></div>
+                        <div class="cyber-corner corner-tr"></div>
+                        <div class="cyber-corner corner-bl"></div>
+                        <div class="cyber-corner corner-br"></div>
+                    </div>
+                    <div class="skill-icon">
+                        <i class="fab fa-js" aria-hidden="true"></i>
+                        <span class="sr-only">JavaScript</span>
+                    </div>
+                    <div class="skill-title">JavaScript</div>
+                    <div class="skill-percentage"><div>Proficiency</div><span>85%</span></div>
+                    <div class="skill-level"><div class="skill-level-bar" data-width="85%"></div></div>
+                </div>
+            </div>
+
+            <div class="cyber-box" data-aos="fade-up" data-aos-delay="200">
+                <div class="cyber-box-inner skill-item">
+                    <div class="cyber-box-corners">
+                        <div class="cyber-corner corner-tl"></div>
+                        <div class="cyber-corner corner-tr"></div>
+                        <div class="cyber-corner corner-bl"></div>
+                        <div class="cyber-corner corner-br"></div>
+                    </div>
+                    <div class="skill-icon">
+                        <i class="fab fa-html5" aria-hidden="true"></i>
+                        <span class="sr-only">HTML5</span>
+                    </div>
+                    <div class="skill-title">HTML5</div>
+                    <div class="skill-percentage"><div>Proficiency</div><span>85%</span></div>
+                    <div class="skill-level"><div class="skill-level-bar" data-width="85%"></div></div>
+                </div>
+            </div>
+
+            <div class="cyber-box" data-aos="fade-up" data-aos-delay="300">
+                <div class="cyber-box-inner skill-item">
+                    <div class="cyber-box-corners">
+                        <div class="cyber-corner corner-tl"></div>
+                        <div class="cyber-corner corner-tr"></div>
+                        <div class="cyber-corner corner-bl"></div>
+                        <div class="cyber-corner corner-br"></div>
+                    </div>
+                    <div class="skill-icon">
+                        <i class="fab fa-css3-alt" aria-hidden="true"></i>
+                        <span class="sr-only">CSS3</span>
+                    </div>
+                    <div class="skill-title">CSS3</div>
+                    <div class="skill-percentage"><div>Proficiency</div><span>80%</span></div>
+                    <div class="skill-level"><div class="skill-level-bar" data-width="80%"></div></div>
+                </div>
+            </div>
+
+            <div class="cyber-box" data-aos="fade-up" data-aos-delay="400">
+                <div class="cyber-box-inner skill-item">
+                    <div class="cyber-box-corners">
+                        <div class="cyber-corner corner-tl"></div>
+                        <div class="cyber-corner corner-tr"></div>
+                        <div class="cyber-corner corner-bl"></div>
+                        <div class="cyber-corner corner-br"></div>
+                    </div>
+                    <div class="skill-icon">
+                        <i class="fas fa-coffee" aria-hidden="true"></i>
+                        <span class="sr-only">Java</span>
+                    </div>
+                    <div class="skill-title">Java</div>
+                    <div class="skill-percentage"><div>Proficiency</div><span>50%</span></div>
+                    <div class="skill-level"><div class="skill-level-bar" data-width="50%"></div></div>
+                </div>
+            </div>
+
+            <div class="cyber-box" data-aos="fade-up" data-aos-delay="500">
+                <div class="cyber-box-inner skill-item">
+                    <div class="cyber-box-corners">
+                        <div class="cyber-corner corner-tl"></div>
+                        <div class="cyber-corner corner-tr"></div>
+                        <div class="cyber-corner corner-bl"></div>
+                        <div class="cyber-corner corner-br"></div>
+                    </div>
+                    <div class="skill-icon">
+                        <i class="fas fa-database" aria-hidden="true"></i>
+                        <span class="sr-only">MySQL</span>
+                    </div>
+                    <div class="skill-title">MySQL</div>
+                    <div class="skill-percentage"><div>Proficiency</div><span>70%</span></div>
+                    <div class="skill-level"><div class="skill-level-bar" data-width="70%"></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+    <!-- Projects Section (replaces Resume) -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2 class="glitch-effect" data-text="Projects">Projects</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="cyber-box" data-aos="fade-up">
+                        <div class="cyber-box-inner">
+                            <h4>EV Service Center Maintenance Management System</h4>
+                            
+                            <p><strong>Tech:</strong> React · Node.js · Java · MySQL</p>
+                            <p><a href="https://github.com/QuocViet-uth/EV-Service-Center-Maintenance-Management-System" target="_blank">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="cyber-box" data-aos="fade-up" data-aos-delay="100">
+                        <div class="cyber-box-inner">
+                            <h4>Game-Rock-Paper-Scissors</h4>
+                            <p><strong>Tech:</strong> HTML · CSS · JavaScript</p>
+                            <p><a href="https://github.com/QuocViet-uth/Nhom17-Game-Rock-Paper-Scissors" target="_blank">GitHub</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="cyber-box" data-aos="fade-up" data-aos-delay="200">
+                        <div class="cyber-box-inner">
+                            <h4>Online classroom web application</h4>
+                            <p><strong>Tech:</strong> Java · JavaScript · HTML · CSS</p>
+                            <p><a href="https://github.com/yourusername/project-c" target="_blank">GitHub</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2 class="glitch-effect" data-text="Contact Me">Contact Me</h2>
+            </div>
+
+            <div class="row justify-content-center" data-aos="fade-up">
+                <div class="col-lg-10">
+                    <div class="contact-methods">
+                        <div class="contact-box">
+                            <div class="contact-box-inner">
+                                <i class="fab fa-github"></i>
+                                <h4>GitHub</h4>
+                                <a href="https://github.com/QuocViet-uth" target="_blank">QuocViet-uth</a>
+                            </div>
+                        </div>
+                        
+                         
+                        
+                        <div class="contact-box">
+                            <div class="contact-box-inner">
+                                <i class="fab fa-facebook"></i>
+                                <h4>Facebook</h4>
+                                <a href="https://www.facebook.com/vince.truong.2005/" target="_blank">facebook.com/vince.truong.2005</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-10" data-aos="fade-up" data-aos-delay="200">
+                    <div class="cyber-box contact-form">
+                        <div class="cyber-box-inner contact-form-inner">
+                            <div class="cyber-box-corners">
+                                <div class="cyber-corner corner-tl"></div>
+                                <div class="cyber-corner corner-tr"></div>
+                                <div class="cyber-corner corner-bl"></div>
+                                <div class="cyber-corner corner-br"></div>
+                            </div>
+                            <form id="contact-form">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <input type="text" name="name" id="name" class="form-control" placeholder="Your Name" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <input type="email" name="email" id="email" class="form-control" placeholder="Your Email" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <input type="text" name="subject" id="subject" class="form-control" placeholder="Subject" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <textarea name="message" id="message" class="form-control" placeholder="Your Message" required></textarea>
+                                    </div>
+                                    <div class="col-12 mt-3">
+                                        <button type="submit" class="btn-cyber w-100">Send Message</button>
+                                    </div>
+                                    <div class="col-12 mt-3">
+                                        <div id="form-status" class="text-center" style="display: none;"></div>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-social">
+                    <a href="https://github.com/QuocViet-uth" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.facebook.com/vince.truong.2005/" target="_blank"><i class="fab fa-facebook"></i></a>
+                     
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize variables
+            const loader = document.querySelector('.loader');
+            const backToTopButton = document.querySelector('.back-to-top');
+            const timelineItems = document.querySelectorAll('.timeline-item');
+            const contactForm = document.getElementById('contact-form');
+            
+            // Custom cursor
+            const cursor = document.querySelector('.custom-cursor');
+            const cursorDot = document.querySelector('.cursor-dot');
+            
+            if (window.innerWidth > 991) {
+                document.addEventListener('mousemove', function(e) {
+                    cursor.style.left = e.clientX + 'px';
+                    cursor.style.top = e.clientY + 'px';
+                    
+                    cursorDot.style.left = e.clientX + 'px';
+                    cursorDot.style.top = e.clientY + 'px';
+                });
+                
+                document.addEventListener('mousedown', function() {
+                    cursor.classList.add('active');
+                });
+                
+                document.addEventListener('mouseup', function() {
+                    cursor.classList.remove('active');
+                });
+                
+                // Add hover effect for links, buttons, etc.
+                const interactiveElements = document.querySelectorAll('a, button, .cyber-box, input, textarea');
+                interactiveElements.forEach(el => {
+                    el.addEventListener('mouseenter', function() {
+                        cursor.classList.add('active');
+                    });
+                    
+                    el.addEventListener('mouseleave', function() {
+                        cursor.classList.remove('active');
+                    });
+                });
+            }
+            
+            // Initialize AOS with refined settings
+            AOS.init({
+                duration: 800,
+                easing: 'ease-out',
+                once: true,
+                offset: 50,
+                disable: 'mobile'
+            });
+            
+            // Terminal Loader Animation
+            const loaderOutputLines = document.querySelectorAll('.loader-output-line');
+            const loaderProgressBar = document.querySelector('.loader-progress-bar');
+            
+            let lineIndex = 0;
+            const showNextLine = () => {
+                if (lineIndex < loaderOutputLines.length) {
+                    loaderOutputLines[lineIndex].style.opacity = 1;
+                    loaderOutputLines[lineIndex].style.transform = 'translateX(0)';
+                    lineIndex++;
+                    setTimeout(showNextLine, 400);
+                }
+            };
+            
+            // Start loader animations
+            setTimeout(function() {
+                showNextLine();
+                loaderProgressBar.style.width = '100%';
+                
+                setTimeout(function() {
+                    loader.classList.add('fade-out');
+                    
+                    setTimeout(function() {
+                        // Initialize main page animations
+                        initPageAnimations();
+                    }, 500);
+                }, 3000);
+            }, 500);
+            
+            // Main page animations
+            function initPageAnimations() {
+                // Initialize GSAP and ScrollTrigger
+                initGSAPAnimations();
+                
+                // Initialize digital rain effect
+                initDigitalRain();
+                
+                // Initialize particles
+                initParticles();
+                
+                // Initialize typing effect
+                initTypingEffect();
+                
+                // Initialize skill bars
+                initSkillBars();
+            }
+            
+            // Initialize GSAP animations
+            function initGSAPAnimations() {
+                // Timeline animations
+                gsap.utils.toArray('.timeline-item').forEach((item, index) => {
+                    ScrollTrigger.create({
+                        trigger: item,
+                        start: 'top 80%',
+                        onEnter: () => {
+                            item.classList.add('active');
+                        },
+                        once: true
+                    });
+                });
+                
+                // Cyber box animations
+                gsap.utils.toArray('.cyber-box').forEach((box) => {
+                    ScrollTrigger.create({
+                        trigger: box,
+                        start: 'top 85%',
+                        onEnter: () => {
+                            gsap.to(box, {
+                                opacity: 1,
+                                duration: 0.5,
+                                ease: 'power2.out'
+                            });
+                        },
+                        once: true
+                    });
+                });
+            }
+            
+            // Initialize Digital Rain
+            function initDigitalRain() {
+                const digitalRain = document.getElementById('digital-rain');
+                if (!digitalRain) return;
+                
+                const characters = '01100101010111101010101110101010111010010101010110101010';
+                const columns = Math.floor(window.innerWidth / 20);
+                
+                for (let i = 0; i < columns; i++) {
+                    const column = document.createElement('div');
+                    column.className = 'rain-column';
+                    column.style.left = (i * 20) + 'px';
+                    column.style.animationDuration = 3 + Math.random() * 8 + 's';
+                    column.style.animationDelay = Math.random() * 5 + 's';
+                    
+                    let columnText = '';
+                    const length = 5 + Math.floor(Math.random() * 15);
+                    for (let j = 0; j < length; j++) {
+                        columnText += characters.charAt(Math.floor(Math.random() * characters.length)) + '<br>';
+                    }
+                    
+                    column.innerHTML = columnText;
+                    digitalRain.appendChild(column);
+                }
+            }
+            
+            // Initialize Particles
+            function initParticles() {
+                if (typeof particlesJS !== 'undefined' && document.getElementById('particles-js')) {
+                    particlesJS('particles-js', {
+                        particles: {
+                            number: {
+                                value: 50,
+                                density: {
+                                    enable: true,
+                                    value_area: 800
+                                }
+                            },
+                            color: {
+                                value: "#00ffd5"
+                            },
+                            shape: {
+                                type: "triangle",
+                                stroke: {
+                                    width: 0,
+                                    color: "#000000"
+                                }
+                            },
+                            opacity: {
+                                value: 0.2,
+                                random: true,
+                                anim: {
+                                    enable: true,
+                                    speed: 1,
+                                    opacity_min: 0.1,
+                                    sync: false
+                                }
+                            },
+                            size: {
+                                value: 3,
+                                random: true,
+                                anim: {
+                                    enable: true,
+                                    speed: 2,
+                                    size_min: 0.3,
+                                    sync: false
+                                }
+                            },
+                            line_linked: {
+                                enable: true,
+                                distance: 150,
+                                color: "#00ffd5",
+                                opacity: 0.2,
+                                width: 1
+                            },
+                            move: {
+                                enable: true,
+                                speed: 1,
+                                direction: "none",
+                                random: true,
+                                straight: false,
+                                out_mode: "out",
+                                bounce: false,
+                                attract: {
+                                    enable: false,
+                                    rotateX: 600,
+                                    rotateY: 1200
+                                }
+                            }
+                        },
+                        interactivity: {
+                            detect_on: "canvas",
+                            events: {
+                                onhover: {
+                                    enable: true,
+                                    mode: "repulse"
+                                },
+                                onclick: {
+                                    enable: true,
+                                    mode: "push"
+                                },
+                                resize: true
+                            },
+                            modes: {
+                                grab: {
+                                    distance: 400,
+                                    line_linked: {
+                                        opacity: 1
+                                    }
+                                },
+                                bubble: {
+                                    distance: 400,
+                                    size: 40,
+                                    duration: 2,
+                                    opacity: 8,
+                                    speed: 3
+                                },
+                                repulse: {
+                                    distance: 100,
+                                    duration: 0.4
+                                },
+                                push: {
+                                    particles_nb: 4
+                                },
+                                remove: {
+                                    particles_nb: 2
+                                }
+                            }
+                        },
+                        retina_detect: true
+                    });
+                }
+            }
+            
+            // Initialize typing effect
+            function initTypingEffect() {
+                const typingText = document.getElementById('typing-text');
+                if (!typingText) return;
+                
+                const text = "Developer Application · Web Designer · Programmer";
+                let i = 0;
+                
+                function typeWriter() {
+                    if (i < text.length) {
+                        typingText.innerHTML += text.charAt(i);
+                        i++;
+                        setTimeout(typeWriter, 50);
+                    }
+                }
+                
+                setTimeout(typeWriter, 1000);
+            }
+            
+            // Initialize skill bars
+            function initSkillBars() {
+                const skillBars = document.querySelectorAll('.skill-level-bar');
+                
+                setTimeout(() => {
+                    skillBars.forEach(bar => {
+                        const width = bar.getAttribute('data-width');
+                        bar.style.width = width;
+                    });
+                }, 1500);
+            }
+            
+            // Navbar scroll effect
+            window.addEventListener('scroll', function() {
+                const navbar = document.querySelector('.navbar');
+                if (navbar) {
+                    if (window.scrollY > 50) {
+                        navbar.classList.add('navbar-scrolled');
+                    } else {
+                        navbar.classList.remove('navbar-scrolled');
+                    }
+                }
+                
+                // Back to top button
+                if (backToTopButton) {
+                    if (window.scrollY > 300) {
+                        backToTopButton.classList.add('active');
+                    } else {
+                        backToTopButton.classList.remove('active');
+                    }
+                }
+                
+                // Update active nav link
+                updateActiveNavLink();
+            });
+            
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        window.scrollTo({
+                            top: target.offsetTop - 70,
+                            behavior: 'smooth'
+                        });
+                        
+                        // Close navbar on mobile when clicking a link
+                        const navbarToggler = document.querySelector('.navbar-toggler');
+                        const navbarCollapse = document.querySelector('.navbar-collapse');
+                        if (navbarCollapse && navbarCollapse.classList.contains('show')) {
+                            navbarToggler.click();
+                        }
+                    }
+                });
+            });
+            
+            // Back to top button click event
+            if (backToTopButton) {
+                backToTopButton.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    window.scrollTo({
+                        top: 0,
+                        behavior: 'smooth'
+                    });
+                });
+            }
+            
+ 
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    const formStatus = document.getElementById('form-status');
+                    if (formStatus) {
+                        formStatus.style.display = 'block';
+                        formStatus.innerHTML = '<div style="color: var(--accent-cyan); padding: 15px; border: 1px solid var(--accent-cyan); border-radius: 4px;"><i class="fas fa-spinner fa-spin" style="margin-right: 8px;"></i>Sending message...</div>';
+                    }
+                    
+                    const name = document.getElementById('name') ? document.getElementById('name').value : '';
+                    const email = document.getElementById('email') ? document.getElementById('email').value : '';
+                    const subject = document.getElementById('subject') ? document.getElementById('subject').value : '';
+                    const message = document.getElementById('message') ? document.getElementById('message').value : '';
+                    
+                    // Telegram Bot details
+                    const botToken = 'myBotToken'; // Your bot token
+                    const chatId = 'myChatID';     // Your chat ID
+                    
+                    // Format message for Telegram
+                    const telegramMessage = 
+                        `🔔 New Contact Form Message 🔔\n\n` +
+                        `👤 Name: ${name}\n` +
+                        `📧 Email: ${email}\n` +
+                        `📝 Subject: ${subject}\n` +
+                        `💬 Message: ${message}`;
+                        
+                    // Send to Telegram
+                    fetch(`https://api.telegram.org/bot${botToken}/sendMessage`, {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                        },
+                        body: JSON.stringify({
+                            chat_id: chatId,
+                            text: telegramMessage
+                        })
+                    })
+                    .then(response => response.json())
+                    .then(data => {
+                        if (data.ok && formStatus) {
+                            formStatus.innerHTML = '<div style="color: var(--accent-cyan); padding: 15px; border: 1px solid var(--accent-cyan); border-radius: 4px;"><i class="fas fa-check-circle" style="margin-right: 8px;"></i>Message sent successfully!</div>';
+                            contactForm.reset();
+                            setTimeout(() => {
+                                formStatus.style.display = 'none';
+                            }, 5000);
+                        } else if (formStatus) {
+                            formStatus.innerHTML = '<div style="color: var(--accent-red); padding: 15px; border: 1px solid var(--accent-red); border-radius: 4px;"><i class="fas fa-exclamation-circle" style="margin-right: 8px;"></i>Something went wrong. Please try again.</div>';
+                            console.error('Telegram API Error:', data);
+                        }
+                    })
+                    .catch(error => {
+                        if (formStatus) {
+                            formStatus.innerHTML = '<div style="color: var(--accent-red); padding: 15px; border: 1px solid var(--accent-red); border-radius: 4px;"><i class="fas fa-exclamation-triangle" style="margin-right: 8px;"></i>Network error. Please check your connection.</div>';
+                        }
+                        console.error('Network Error:', error);
+                    });
+                });
+            }
+            
+            // Call updateActiveNavLink once on load
+            updateActiveNavLink();
+            
+            // Three.js Background Effects
+            function initThreeJsBackground() {
+                if (typeof THREE === 'undefined') return;
+                
+                const canvasContainer = document.createElement('div');
+                canvasContainer.id = 'canvas-container';
+                document.body.appendChild(canvasContainer);
+                
+                const scene = new THREE.Scene();
+                const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+                
+                const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+                renderer.setSize(window.innerWidth, window.innerHeight);
+                renderer.setClearColor(0x000000, 0);
+                canvasContainer.appendChild(renderer.domElement);
+                
+                // Create grid of small cubes
+                const cubes = [];
+                const cubeGeometry = new THREE.BoxGeometry(0.5, 0.5, 0.5);
+                const cubeMaterial = new THREE.MeshBasicMaterial({ 
+                    color: 0x00ffd5,
+                    wireframe: true,
+                    transparent: true,
+                    opacity: 0.2
+                });
+                
+                for (let i = 0; i < 50; i++) {
+                    const cube = new THREE.Mesh(cubeGeometry, cubeMaterial);
+                    cube.position.x = (Math.random() - 0.5) * 20;
+                    cube.position.y = (Math.random() - 0.5) * 20;
+                    cube.position.z = (Math.random() - 0.5) * 20 - 10;
+                    cube.rotation.x = Math.random() * Math.PI;
+                    cube.rotation.y = Math.random() * Math.PI;
+                    
+                    scene.add(cube);
+                    cubes.push({
+                        mesh: cube,
+                        rotationSpeed: {
+                            x: (Math.random() - 0.5) * 0.01,
+                            y: (Math.random() - 0.5) * 0.01
+                        }
+                    });
+                }
+                
+                camera.position.z = 5;
+                
+                // Animation loop
+                function animate() {
+                    requestAnimationFrame(animate);
+                    
+                    cubes.forEach(cube => {
+                        cube.mesh.rotation.x += cube.rotationSpeed.x;
+                        cube.mesh.rotation.y += cube.rotationSpeed.y;
+                    });
+                    
+                    renderer.render(scene, camera);
+                }
+                
+                animate();
+                
+                // Handle window resize
+                window.addEventListener('resize', () => {
+                    camera.aspect = window.innerWidth / window.innerHeight;
+                    camera.updateProjectionMatrix();
+                    renderer.setSize(window.innerWidth, window.innerHeight);
+                });
+            }
+            
+            // Initialize Three.js effects if window width > 768
+            if (window.innerWidth > 768) {
+                setTimeout(() => {
+                    initThreeJsBackground();
+                }, 4000);
+            }
+            
+            // Glitch text effect initialization
+            setTimeout(() => {
+                const glitchTexts = document.querySelectorAll('.glitch-effect');
+                glitchTexts.forEach(text => {
+                    const content = text.textContent;
+                    text.setAttribute('data-text', content);
+                });
+            }, 1000);
+        });
+        
+        // Check if element is in viewport - function definition outside DOMContentLoaded
+        function isElementInViewport(el) {
+            if (!el) return false;
+            const rect = el.getBoundingClientRect();
+            return (
+                rect.top <= (window.innerHeight * 0.85) &&
+                rect.bottom >= 0
+            );
+        }
+        
+        // Update active navigation link based on scroll position - function definition outside DOMContentLoaded
+        function updateActiveNavLink() {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+            
+            let currentSection = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                const sectionHeight = section.clientHeight;
+                
+                if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
+                    currentSection = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + currentSection) {
+                    link.classList.add('active');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
