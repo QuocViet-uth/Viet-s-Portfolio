@@ -564,7 +564,7 @@ h1, h2, h3, h4, h5, h6 {
             -webkit-mask-composite: destination-out;
             padding: 1px;
             border-radius: inherit;
-            opacity: 0.8;
+            opacity: 0.9;
         }
 
         .cyber-box::after {
@@ -1998,4 +1998,87 @@ h1, h2, h3, h4, h5, h6 {
 /* small accessibility: disable animations when prefers-reduced-motion */
 @media (prefers-reduced-motion: reduce) {
   .neon-text, .flicker, .letters span, .reveal-text { animation: none !important; transition: none !important; transform: none !important; opacity: 1 !important; }
+}
+
+/* Make contact boxes match cyber-box visuals and interactions */
+.contact-box {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--border-radius);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s, opacity 0.3s;
+  padding: 2px; /* keep same outer padding as cyber-box */
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.02);
+}
+
+/* outer frame similar to cyber-box */
+.contact-box::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--gradient-card);
+  padding: 1px;
+  border-radius: inherit;
+  opacity: 0.9;
+  z-index: 0;
+  -webkit-mask-composite: destination-out;
+  mask-composite: exclude;
+}
+
+/* animated overlay gradient */
+.contact-box::after {
+  content: "";
+  position: absolute;
+  top: -150%;
+  left: -150%;
+  width: 400%;
+  height: 400%;
+  background: conic-gradient(
+    transparent,
+    var(--accent-red),
+    transparent 15%,
+    transparent 70%,
+    var(--accent-cyan),
+    transparent 85%
+  );
+  opacity: 0;
+  animation: rotateGradient 8s linear infinite;
+  z-index: 0;
+}
+.contact-box:hover::after { opacity: 0.14; }
+
+/* cyber corners inside contact box (if you want corners, keep markup .cyber-box-corners) */
+.contact-box .cyber-box-corners,
+.cyber-box .cyber-box-corners {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 3;
+}
+.contact-box .cyber-corner,
+.cyber-box .cyber-corner {
+  transition: all 0.28s ease;
+}
+.contact-box:hover .cyber-corner,
+.cyber-box:hover .cyber-corner {
+  width: 15px;
+  height: 15px;
+  border-color: var(--accent-cyan);
+  opacity: 1;
+}
+
+/* icon hover一致 */
+.contact-box i,
+.cyber-box .skill-icon i {
+  transition: transform 0.32s, color 0.32s, background 0.32s, box-shadow 0.32s;
+}
+.contact-box:hover i,
+.cyber-box:hover .skill-icon i {
+  transform: scale(1.08) rotate(-6deg);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.45);
+}
+
+/* Accessibility: tắt animation nếu user giảm chuyển động */
+@media (prefers-reduced-motion: reduce) {
+  .cyber-box, .contact-box, .cyber-box::after, .contact-box::after, .cyber-box::before, .contact-box::before { animation: none !important; transition: none !important; transform: none !important; opacity: 1 !important; }
 }
